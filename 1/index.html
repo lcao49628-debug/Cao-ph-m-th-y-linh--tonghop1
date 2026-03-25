@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Quản lý bài hát</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+  <h2>Quản lý bài hát</h2>
+
+  <input id="name" placeholder="Tên bài hát">
+  <input id="singer" placeholder="Ca sĩ">
+  <button onclick="addSong()">Thêm</button>
+
+  <br><br>
+
+  <input id="search" placeholder="Tìm kiếm...">
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Tên</th>
+        <th>Ca sĩ</th>
+        <th>Xóa</th>
+      </tr>
+    </thead>
+    <tbody id="list"></tbody>
+  </table>
+
+  <script src="./index.js"></script>
+</body>
+</html>
